@@ -11,12 +11,12 @@
     "process-shp": "npx tsx scripts/process-shp.ts"
   },
   "dependencies": {
-    "@arcgis/core": "^5.0.4",
+    "@arcgis/core": "^5.2.13",
     "@turf/turf": "^7.1.0",
     "clsx": "^2.1.0",
     "exceljs": "^4.4.0",
-    "maplibre-gl": "^4.7.0",
-    "next": "^14.2.0",
+    "maplibre-gl": "^5.24.1",
+    "next": "^16.5.3",
     "proj4": "^2.20.2",
     "react": "^18.3.0",
     "react-dom": "^18.3.0",
@@ -30,11 +30,11 @@
     "@types/react-dom": "^18.3.0",
     "autoprefixer": "^10.4.0",
     "eslint": "^8.0.0",
-    "eslint-config-next": "^14.2.0",
-    "postcss": "^8.4.0",
+    "eslint-config-next": "^16.5.3",
+    "postcss": "^8.5.23",
     "shapefile": "^0.6.6",
     "tailwindcss": "^3.4.0",
-    "tsx": "^4.19.0",
+    "tsx": "^4.23.18",
     "typescript": "^5.5.0"
   }
 }
